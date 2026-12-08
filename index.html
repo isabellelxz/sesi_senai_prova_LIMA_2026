@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geek Games | Biblioteca de Jogos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">GEEK<span>GAMES</span></div>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#cadastro">Cadastrar jogo</a>
+            <a href="#biblioteca">Biblioteca</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+  <div class="central">
+    <div class="hero-texto">
+      <p class="subtitulo">SUA CENTRAL GAMER</p>
+      <h1>Seu universo de jogos começa aqui.</h1>
+      <p class="descricao">
+        Organize seus jogos favoritos, registre novas aventuras e mantenha sua coleção sempre atualizada.
+      </p>
+      <a href="#cadastro" class="botao">Cadastrar jogo</a>
+    </div>
+
+    <div class="hero-imagem">
+      <img src="foto.jpg" alt="Ana e Isa">
+    </div>
+  </div>
+</section>
+
+        </section>
+
+        <section class="cadastro" id="cadastro">
+            <div class="titulo">
+                <p>ADICIONE À SUA COLEÇÃO</p>
+                <h2>Cadastrar novo jogo</h2>
+            </div>
+
+            <form id="formJogo">
+                <div class="campo">
+                    <label for="nome">Nome do jogo</label>
+                    <input type="text" id="nome"
+                        placeholder="Ex: Minecraft" required>
+                </div>
+
+                <div class="linha">
+                    <div class="campo">
+                        <label for="genero">Gênero</label>
+                        <select id="genero" required>
+                            <option value="">Selecione</option>
+                            <option>RPG</option>
+                            <option>Aventura</option>
+                            <option>Ação</option>
+                            <option>Estratégia</option>
+                            <option>FPS</option>
+                            <option>Corrida</option>
+                            <option>Esporte</option>
+                            <option>Indie</option>
+                            <option>Outro</option>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label for="plataforma">Plataforma</label>
+                        <select id="plataforma" required>
+                            <option value="">Selecione</option>
+                            <option>PC</option>
+                            <option>PlayStation</option>+
+                            <option>Xbox</option>
+                            <option>Nintendo Switch</option>
+                            <option>Mobile</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="campo">
+                    <label for="imagem">Link da capa (opcional)</label>
+                    <input type="url" id="imagem"
+                        placeholder="https://exemplo.com/imagem.jpg">
+                </div>
+
+                <div class="campo">
+                    <label for="descricao">Descrição</label>
+                    <textarea id="descricao"
+                        placeholder="Conte um pouco sobre o jogo..."
+                        rows="4"></textarea>
+                </div>
+
+                <button type="submit" id="botaoSalvar">
+                    Adicionar à biblioteca
+                </button>
+            </form>
+        </section>
+
+        <section class="biblioteca" id="biblioteca">
+            <div class="titulo">
+                <p>SUA COLEÇÃO PESSOAL</p>
+                <h2>Biblioteca de jogos</h2>
+            </div>
+
+            <input type="text" id="pesquisa"
+                class="pesquisa"
+                placeholder="Pesquisar jogo pelo nome...">
+
+            <div class="contador">
+                <span id="totalJogos">0 jogos cadastrados</span>
+            </div>
+
+            <div id="listaJogos" class="lista-jogos">
+                <p class="vazio">Sua biblioteca ainda está vazia.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>GEEKGAMES © 2026 — Feito para quem ama jogar.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

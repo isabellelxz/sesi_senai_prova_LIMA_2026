@@ -1,0 +1,356 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0e0e13;
+    color: #f1f1f5;
+    font-family: 'Inter', sans-serif;
+}
+
+/* CABEÇALHO */
+header {
+    height: 75px;
+    padding: 0 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #14141c;
+    border-bottom: 1px solid #252530;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #9b68ff;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #b5b5c2;
+    text-decoration: none;
+    font-size: 14px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #a77aff;
+}
+
+/* PARTE INICIAL */
+.hero {
+    min-height: 390px;
+    padding: 90px 12%;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(90deg, #11111a 35%, rgba(17,17,26,.65)),
+        linear-gradient(135deg, #31204f, #101019);
+    border-bottom: 1px solid #292535;
+}
+
+.central {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-imagem img {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #8c58e8;
+}
+
+.subtitulo,
+.titulo p {
+    color: #a77aff;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    max-width: 600px;
+    font-size: 43px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.descricao {
+    color: #aaaab8;
+    max-width: 520px;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* BOTÃO */
+.botao {
+    display: inline-block;
+    padding: 13px 22px;
+    background: #8c58e8;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.botao:hover {
+    background: #7542cc;
+    transform: translateY(-2px);
+}
+
+/* CADASTRO E BIBLIOTECA */
+.cadastro,
+.biblioteca {
+    padding: 65px 12%;
+}
+
+.titulo h2 {
+    font-size: 27px;
+    margin-bottom: 30px;
+}
+
+form {
+    background: #171720;
+    border: 1px solid #292936;
+    border-radius: 9px;
+    padding: 30px;
+    max-width: 750px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+label {
+    font-size: 13px;
+    color: #c8c8d3;
+}
+
+input,
+select,
+textarea {
+    background: #101018;
+    border: 1px solid #333340;
+    border-radius: 5px;
+    padding: 13px;
+    color: white;
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+    width: 100%;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #9362ed;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.linha {
+    display: flex;
+    gap: 20px;
+}
+
+/* BOTÃO DO FORMULÁRIO */
+form button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 5px;
+    background: #8c58e8;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .3s;
+}
+
+form button:hover {
+    background: #7542cc;
+}
+
+/* PESQUISA */
+.pesquisa {
+    max-width: 500px;
+    margin-bottom: 20px;
+}
+
+.contador {
+    color: #9999a8;
+    font-size: 13px;
+    margin-bottom: 22px;
+}
+
+/* LISTA DE JOGOS */
+.lista-jogos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.card-jogo {
+    background: #181821;
+    border: 1px solid #292936;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.card-jogo:hover {
+    transform: translateY(-4px);
+    border-color: #7650b9;
+}
+
+.card-jogo img {
+    width: 100%;
+    height: 145px;
+    object-fit: cover;
+    background: #292435;
+}
+
+.card-conteudo {
+    padding: 17px;
+}
+
+.card-conteudo h3 {
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.tag {
+    display: inline-block;
+    background: #302343;
+    color: #c7a7ff;
+    padding: 5px 9px;
+    border-radius: 4px;
+    font-size: 11px;
+    margin: 0 5px 10px 0;
+}
+
+.card-conteudo p {
+    font-size: 12px;
+    color: #a6a6b3;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    overflow-wrap: anywhere;
+}
+
+/* AÇÕES DOS JOGOS */
+.acoes {
+    display: flex;
+    gap: 8px;
+}
+
+.acoes button {
+    flex: 1;
+    padding: 9px;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.editar {
+    background: #514078;
+}
+
+.excluir {
+    background: #873b48;
+}
+
+.vazio {
+    color: #858593;
+    font-size: 14px;
+    padding: 20px 0;
+}
+
+/* RODAPÉ */
+footer {
+    background: #14141c;
+    border-top: 1px solid #292936;
+    text-align: center;
+    padding: 25px;
+    color: #858593;
+    font-size: 12px;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 650px) {
+    header {
+        padding: 15px 5%;
+        height: auto;
+        flex-direction: column;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 70px 7%;
+    }
+
+    .central {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .hero-imagem img {
+        width: 200px;
+        height: 200px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .cadastro,
+    .biblioteca {
+        padding: 50px 7%;
+    }
+
+    .linha {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    form {
+        padding: 20px;
+    }
+}
